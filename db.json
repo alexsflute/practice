@@ -1,0 +1,55 @@
+{
+  "cats": [
+    {
+      "id": 1,
+      "name": "Мурка",
+      "breed": "Британская короткошерстная",
+      "age": 3,
+      "color": "Серая",
+      "vaccinated": true,
+      "favoriteFood": "Курица"
+    },
+    {
+      "id": 2,
+      "name": "Оскар",
+      "breed": "Мейн-кун",
+      "age": 5,
+      "color": "Рыжий",
+      "vaccinated": true,
+      "favoriteFood": "Говядина"
+    },
+    {
+      "id": 3,
+      "name": "Луна",
+      "breed": "Сфинкс",
+      "age": 2,
+      "color": "Розовая",
+      "vaccinated": false,
+      "favoriteFood": "Индейка"
+    }
+  ],
+
+  "owners": [
+    {
+      "id": 1,
+      "name": "Мяу 2",
+      "city": "Павлодар"
+    },
+    {
+      "id": 2,
+      "name": "Мяу 1",
+      "city": "Новосибирск"
+    }
+  ],
+
+  "adoptions": [
+    {
+      "id": 1,
+      "catId": 1,
+      "ownerId": 1,
+      "date": "2026-07-18"
+    }
+  ]
+}
+
+
